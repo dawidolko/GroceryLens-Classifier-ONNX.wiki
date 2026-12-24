@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Dataset licence: [MIT](https://github.com/dawidolko/GroceryLens-Classifier-ONNX/blob/main/data/GroceryStoreDataset/LICENSE), © 2019 Marcus Klasson · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
